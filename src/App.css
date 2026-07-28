@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+  /* Brand */
+  --primary: #1F3A36;      /* Deep Forest Green */
+  --secondary: #C8A96A;    /* Champagne Gold */
+  --tertiary: #8A7D72;     /* Warm Stone */
+
+  /* Neutrals */
+  --neutral-100: #F8F6F2;
+  --neutral-200: #ECE8E1;
+  --neutral-300: #D9D3CA;
+  --neutral-400: #A59C91;
+  --neutral-500: #6B645C;
+  --neutral-600: #403B37;
+  --neutral-700: #22201E;
+  --neutral-800: #151413;
+  --neutral-900: #0D0D0D;
+
+  /* Text */
+  --text-primary: #111111;
+  --text-secondary: #666666;
+  --text-light: #FFFFFF;
+
+  /* Backgrounds */
+  --background: #F8F6F2;
+  --surface: #FFFFFF;
+  --surface-dark: #1B1B1B;
+
+  /* Borders */
+  --border: #DDD7CF;
+
+}
+
+.heading {
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+
+}
+
+.paragraph {
+    font-family: "Manrope", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--primary);
+    border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--secondary);
+}
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
